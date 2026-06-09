@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "545241080426",
+    "firebase_url": "https://minijobs-563c7-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "minijobs-563c7",
+    "storage_bucket": "minijobs-563c7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:545241080426:android:873bc6211ac4e95781a013",
+        "android_client_info": {
+          "package_name": "com.example.minijobs2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA83HdryuMtwagBihajNlDj9aMd399lnM8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
